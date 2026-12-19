@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BukuKu · Buku Teks dan DSKP</title>
+<meta name="claude:search" content="Laman satu halaman untuk guru memuat turun buku teks dan DSKP KSSM Tingkatan 1 hingga 5. Guru scroll senarai subjek ikut tingkatan, cari subjek, dan tekan butang Buku Teks atau DSKP. Reka bentuk bersih warna teal dengan logo BukuKu, boleh dipasang sebagai PWA.">
+<meta name="description" content="Muat turun buku teks dan DSKP KSSR, KSSM dan KP2027, Tahun 1 hingga Tingkatan 5. Tanpa login.">
+<meta name="theme-color" content="#0F766E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BukuKu">
+<style>
+@font-face{font-family:"Jakarta";src:url(fonts/PlusJakartaSans.ttf) format("truetype");font-weight:200 800;font-display:swap}
+:root{
+  --teal:#0F766E; --teal-ink:#0B5A54; --teal-wash:#E7F2F0;
+  --amber:#F2A541; --ink:#17302E; --text:#1F2A2E; --muted:#66747A;
+  --line:#E3E7E6; --paper:#FAFAF7; --white:#fff;
+  --r-sm:9px; --r-md:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:200px}@media (min-width:700px){html{scroll-padding-top:140px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font-family:"Jakarta",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--paper);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+/* kepala */
+header.top{padding:28px 0 16px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand svg{height:38px;width:auto;display:block}
+.install{font:inherit;font-size:14px;font-weight:600;color:var(--teal-ink);background:var(--teal-wash);border:0;border-radius:var(--r-sm);padding:8px 12px;cursor:pointer}
+.install[hidden]{display:none}
+.lede{margin:22px 0 0;font-size:clamp(22px,5vw,28px);line-height:1.25;font-weight:700;color:var(--ink);letter-spacing:-.01em;max-width:22ch}
+.lede span{color:var(--teal)}
+.sub{margin:8px 0 0;color:var(--muted);font-size:15px}
+
+/* bar melekat */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{padding-top:12px;padding-bottom:12px;display:grid;gap:10px}
+.search{position:relative}
+.search input{width:100%;font:inherit;font-size:16px;padding:11px 14px 11px 40px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--white);color:var(--text)}
+.search input:focus{outline:2px solid var(--teal);outline-offset:-1px;border-color:transparent}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:6px 20px}
+.jump .ln{display:flex;gap:6px;align-items:center}
+.jump::-webkit-scrollbar{display:none}
+.jump a{flex:0 0 auto;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--white);transition:all .15s}
+.jump a:hover{color:var(--ink)}
+.jump a.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.jump a{min-width:38px;text-align:center;padding:7px 0}
+@media (max-width:380px){.jump a{min-width:34px}}
+.jump .grp{flex:0 0 74px;font-size:13px;font-weight:600;color:var(--muted)}
+@media (min-width:700px){.jump .grp{flex-basis:auto;margin-right:4px}}
+.pick{position:relative}
+.pick summary{list-style:none;width:auto!important;padding-right:9px}.pick summary::-webkit-details-marker{display:none}
+.pick summary small{font-size:11px;font-weight:700;opacity:.75;margin-left:-2px}
+.pick summary svg{width:13px;height:13px;transition:transform .15s}
+.pick[open] summary svg{transform:rotate(180deg)}
+.menu{position:absolute;right:0;top:calc(100% + 6px);z-index:4;min-width:200px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:0 10px 30px -12px rgba(23,48,46,.35);padding:6px}
+.menu p{margin:4px 8px 6px;font-size:12.5px;color:var(--muted);font-weight:600}
+.menu .opt{display:flex;align-items:center;gap:8px;padding:10px;border-radius:var(--r-sm);text-decoration:none;font-size:14.5px;font-weight:600;color:var(--ink)}
+.menu .opt svg{width:15px;height:15px;stroke:var(--teal)}
+.menu .opt:hover,.menu .opt:focus-visible{background:var(--teal-wash);outline:none}
+
+/* senarai */
+main{padding-bottom:64px}
+section.ting{padding-top:28px}
+#list > .empty{margin:0}
+.ting h2{display:flex;align-items:baseline;gap:8px;margin:0 0 6px;font-size:15px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.ting h2 b{font-size:44px;line-height:1;font-weight:800;color:var(--teal);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.ting h2 small{margin-left:auto;font-size:13px;font-weight:500}
+ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row .nm{flex:1;min-width:0;font-weight:600;color:var(--ink);font-size:16px}
+.row .acts{display:flex;gap:6px;flex:0 0 auto}
+.btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13.5px;font-weight:700;text-decoration:none;padding:8px 11px;border-radius:var(--r-sm);border:1px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
+.btn svg{width:14px;height:14px;stroke:currentColor;flex:0 0 auto}
+.btn.bt{background:var(--teal);color:#fff}
+.btn.bt:hover{background:var(--teal-ink)}
+.btn.ds{background:var(--white);color:var(--teal-ink);border-color:#BFD9D5}
+.btn.ds:hover{border-color:var(--teal)}
+.btn[aria-disabled="true"]{background:transparent;color:#A9B3B6;border:1px dashed #D3D9D8;cursor:not-allowed}
+.btn:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.btn.bt{width:116px;justify-content:center}.btn.ds{width:84px;justify-content:center}
+@media (max-width:360px){.row{flex-wrap:wrap;gap:8px}.row .nm{flex-basis:100%}}
+@media (max-width:480px){.btn{font-size:13px;padding:8px 9px;gap:5px}.btn.bt{width:106px}.btn.ds{width:78px}.row .nm{font-size:15px;line-height:1.3}}
+
+.empty{padding:40px 0;color:var(--muted);text-align:center}
+.note{margin:28px 0 0;padding:12px 14px;border-left:3px solid var(--amber);background:#FFF8EC;color:#6B4A12;font-size:14px;border-radius:0 var(--r-sm) var(--r-sm) 0}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:13.5px}
+footer p{margin:0 0 6px}
+footer .cr{color:var(--ink);font-weight:600;margin-bottom:10px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:11px 16px;border-radius:var(--r-sm);font-size:14px;max-width:calc(100% - 40px);transition:all .2s;pointer-events:none;z-index:9}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.mode{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 20px}
+.mode button{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;text-align:left;font:inherit;padding:16px;border-radius:var(--r-md);border:1.5px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.mode button svg{grid-row:span 2;width:30px;height:30px;stroke:var(--teal)}
+.mode button b{font-size:18px;font-weight:800;letter-spacing:-.01em}
+.mode button small{font-size:13px;color:var(--muted)}
+.mode button:hover{border-color:#9CC9C3}
+.mode button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.mode button[aria-pressed="true"] svg{stroke:#fff}
+.mode button[aria-pressed="true"] small{color:#CDE7E3}
+.mode button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+@media (max-width:400px){.mode button{padding:14px 12px;column-gap:9px}.mode button svg{width:24px;height:24px}.mode button b{font-size:16px}}
+.acts{flex-wrap:wrap;justify-content:flex-end}
+.btn.ds{width:auto!important;min-width:52px;justify-content:center}
+.row.many{flex-wrap:wrap}.row.many .nm{flex-basis:100%}.row.many .acts{justify-content:flex-start}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <a href="#" aria-label="BukuKu, ke atas"><svg role="img" aria-label="BukuKu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 934 300"><rect x="20" y="20" width="260" height="260" rx="62" fill="#0F766E"/>
+<g transform="translate(54.64999999999999,232)"><path d="M15.180000000000001 0.0V-171.35H87.63000000000001Q105.34 -171.35 117.99000000000001 -165.37Q130.64000000000001 -159.39000000000001 137.31 -148.235Q143.98000000000002 -137.08 143.98000000000002 -121.21000000000001Q143.98000000000002 -109.94 137.77 -99.705Q131.56 -89.47 117.30000000000001 -82.57000000000001V-100.05000000000001Q130.87 -94.76 138.23000000000002 -87.4Q145.59 -80.04 148.35000000000002 -71.415Q151.11 -62.790000000000006 151.11 -53.36Q151.11 -28.060000000000002 134.32 -14.030000000000001Q117.53 0.0 87.63000000000001 0.0ZM50.830000000000005 -31.05H91.77000000000001Q102.58 -31.05 109.02000000000001 -37.26Q115.46000000000001 -43.47 115.46000000000001 -53.36Q115.46000000000001 -63.480000000000004 109.02000000000001 -69.69Q102.58 -75.9 91.77000000000001 -75.9H50.830000000000005ZM50.830000000000005 -106.95H90.16000000000001Q98.44 -106.95 103.38499999999999 -111.665Q108.33 -116.38000000000001 108.33 -124.2Q108.33 -132.02 103.38499999999999 -136.735Q98.44 -141.45000000000002 90.16000000000001 -141.45000000000002H50.830000000000005Z" fill="#FFFFFF"/></g>
+<path d="M214,20 H246 V108 L230,95 L214,108 Z" fill="#F2A541"/><path d="M339.9 205.0V93.25H387.15Q398.7 93.25 406.95 97.15Q415.2 101.05 419.54999999999995 108.325Q423.9 115.60000000000001 423.9 125.95Q423.9 133.3 419.85 139.97500000000002Q415.8 146.65 406.5 151.15V139.75Q415.35 143.2 420.15 148.0Q424.95 152.8 426.75 158.425Q428.55 164.05 428.55 170.2Q428.55 186.7 417.6 195.85Q406.65 205.0 387.15 205.0ZM363.15 184.75H389.85Q396.9 184.75 401.1 180.7Q405.3 176.65 405.3 170.2Q405.3 163.6 401.1 159.55Q396.9 155.5 389.85 155.5H363.15ZM363.15 135.25H388.8Q394.2 135.25 397.42499999999995 132.175Q400.65 129.10000000000002 400.65 124.0Q400.65 118.9 397.42499999999995 115.825Q394.2 112.75 388.8 112.75H363.15Z" fill="#17302E"/><path d="M471.15 206.8Q461.25 206.8 454.275 202.525Q447.3 198.25 443.70000000000005 190.6Q440.1 182.95 440.1 172.75V123.10000000000001H462.6V170.95Q462.6 175.6 464.475 179.125Q466.35 182.65 469.8 184.60000000000002Q473.25 186.55 477.6 186.55Q482.1 186.55 485.475 184.60000000000002Q488.85 182.65 490.725 179.125Q492.6 175.6 492.6 170.95V123.10000000000001H515.1V205.0H494.1V188.8L495.3 192.4Q492.45 199.75 486.075 203.275Q479.7 206.8 471.15 206.8Z" fill="#17302E"/><path d="M531.6 205.0V91.45H554.1V164.2L545.7 161.5L581.85 123.10000000000001H609.6L579.9 156.1L609.45 205.0H583.95L559.2 163.45L572.25 160.15L547.2 187.45L554.1 174.4V205.0Z" fill="#17302E"/><path d="M648.9 206.8Q639.0 206.8 632.025 202.525Q625.05 198.25 621.45 190.6Q617.85 182.95 617.85 172.75V123.10000000000001H640.35V170.95Q640.35 175.6 642.225 179.125Q644.1 182.65 647.55 184.60000000000002Q651.0 186.55 655.35 186.55Q659.85 186.55 663.225 184.60000000000002Q666.6 182.65 668.475 179.125Q670.35 175.6 670.35 170.95V123.10000000000001H692.85V205.0H671.85V188.8L673.05 192.4Q670.2 199.75 663.825 203.275Q657.45 206.8 648.9 206.8Z" fill="#17302E"/><path d="M711.0 205.0V93.25H734.25V149.2L727.8000000000001 146.95L772.5 93.25H801.6L757.35 146.65L758.7 130.15L802.5 205.0H775.35L748.0500000000001 157.75L734.25 174.4V205.0Z" fill="#0F766E"/><path d="M841.8 206.8Q831.9 206.8 824.925 202.525Q817.9499999999999 198.25 814.3499999999999 190.6Q810.75 182.95 810.75 172.75V123.10000000000001H833.25V170.95Q833.25 175.6 835.125 179.125Q837.0 182.65 840.45 184.60000000000002Q843.9 186.55 848.25 186.55Q852.75 186.55 856.125 184.60000000000002Q859.5 182.65 861.375 179.125Q863.25 175.6 863.25 170.95V123.10000000000001H885.75V205.0H864.75V188.8L865.9499999999999 192.4Q863.1 199.75 856.725 203.275Q850.35 206.8 841.8 206.8Z" fill="#0F766E"/></svg></a>
+      <button class="install" id="install" hidden>Pasang app</button>
+    </div>
+    <h1 class="lede">Buku teks dan DSKP, <span>terus muat turun.</span></h1>
+    <p class="sub">KSSR, KSSM dan KP2027, Tahun 1 hingga Tingkatan 5.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="mode" role="group" aria-label="Pilih jenis fail">
+    <button data-m="buku_teks" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><b>Buku Teks</b><small id="n-buku_teks"></small></button>
+    <button data-m="dskp" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><b>DSKP</b><small id="n-dskp"></small></button>
+  </div>
+</div>
+
+<div class="bar">
+  <div class="wrap">
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Cari subjek, contoh: Sejarah" autocomplete="off" aria-label="Cari subjek">
+    </label>
+    <nav class="jump" id="jump" aria-label="Lompat ke tahap"></nav>
+  </div>
+</div>
+
+<main class="wrap"><p class="note" id="preview" hidden>Pratonton: senarai sudah sebenar, tetapi pautan Google Drive belum diisi.</p><div id="list" aria-live="polite"></div></main>
+
+<footer>
+  <div class="wrap">
+    <p id="status"></p>
+    <p class="cr">© 2026 Cikgu Ikhwan. Hak cipta laman BukuKu terpelihara.</p>
+    <p>Buku teks dan DSKP ialah hak cipta Kementerian Pendidikan Malaysia.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
