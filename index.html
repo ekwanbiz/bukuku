@@ -2,7 +2,7 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>BukuKu · Buku Teks dan DSKP</title>
 <meta name="claude:search" content="Laman satu halaman untuk guru memuat turun buku teks dan DSKP KSSM Tingkatan 1 hingga 5. Guru scroll senarai subjek ikut tingkatan, cari subjek, dan tekan butang Buku Teks atau DSKP. Reka bentuk bersih warna teal dengan logo BukuKu, boleh dipasang sebagai PWA.">
 <meta name="description" content="Muat turun buku teks dan DSKP KSSR, KSSM dan KP2027, Tahun 1 hingga Tingkatan 5. Tanpa login.">
@@ -21,6 +21,7 @@
   --r-sm:9px; --r-md:14px;
 }
 *{box-sizing:border-box}
+html,body{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html{scroll-behavior:smooth;scroll-padding-top:200px}@media (min-width:700px){html{scroll-padding-top:140px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;font-family:"Jakarta",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--paper);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -212,6 +213,11 @@ ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 </footer>
 
 <div class="toast" id="toast" role="status"></div>
+<script>
+// Kunci zum: halang cubit dan ketik dua kali (iPhone abaikan user-scalable=no)
+document.addEventListener('gesturestart',function(e){e.preventDefault()},{passive:false});
+document.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preventDefault()},{passive:false});
+</script>
 <script src="app.js"></script>
 </body>
 </html>
