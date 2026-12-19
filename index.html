@@ -90,22 +90,23 @@ ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 
 .empty{padding:40px 0;color:var(--muted);text-align:center}
 .note{margin:28px 0 0;padding:12px 14px;border-left:3px solid var(--amber);background:#FFF8EC;color:#6B4A12;font-size:14px;border-radius:0 var(--r-sm) var(--r-sm) 0}
-footer{border-top:1px solid var(--line);padding:28px 0 calc(48px + env(safe-area-inset-bottom));color:var(--muted);font-size:13px;line-height:1.5;text-align:center}
-footer p{margin:0;text-wrap:balance}
-footer .cr{color:var(--ink);font-weight:600;font-size:14px}
-footer .by{margin-top:2px}
-footer .mj{margin-top:12px;font-weight:700;color:var(--text)}
-footer .kpm{margin-top:12px;font-size:12px}
-footer #status{margin-top:16px;font-size:12px}
-footer #status:empty{display:none}
-.tg{margin:32px 0 36px;display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:20px;border:2px solid #2AABEE;border-bottom-width:5px;background:color-mix(in srgb,#2AABEE 9%,var(--white))}
-.tg .lg{width:56px;height:56px;flex:none}
-.tg .tx{flex:1;min-width:0}
-.tg h3{margin:0;font-size:18px;font-weight:800;color:var(--ink)}
-.tg p{margin:3px 0 0;font-size:14px;line-height:1.4;color:var(--muted)}
-.tg a.go{flex:none;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px;border-radius:14px;background:#2AABEE;color:#fff;font-weight:800;font-size:15px;text-decoration:none;border-bottom:4px solid #1A8BC7}
-@media(max-width:600px){.tg{flex-wrap:wrap;gap:12px}.tg .lg{width:48px;height:48px}.tg a.go{width:100%;justify-content:center}}
-@media(min-width:900px){.tg{margin:44px 0 44px}}
+.milik{margin-top:40px;padding:24px 0 calc(32px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.45}
+.milik .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.milik .mk{display:flex;align-items:center;gap:12px;text-align:left}
+.milik .mk div{display:flex;flex-direction:column}
+.milik .mn{font-size:16px;font-weight:800;color:var(--ink)}
+.milik .mn span{color:var(--teal)}
+.milik .mp{color:var(--text);font-weight:600}
+.milik .tgk{display:block;width:48px;height:48px;flex:none;border-radius:50%;transition:transform .15s}
+.milik .tgk:hover{transform:scale(1.06)}
+.milik .tgk svg{width:100%;height:100%;display:block}
+.milik .tgt{color:#2AABEE;font-weight:700;font-size:13px;text-decoration:none}
+.milik .tgt:hover{text-decoration:underline}
+.milik p{margin:0;text-wrap:balance}
+.milik .mc{font-size:12px;color:var(--muted)}
+.milik .mj{margin-top:-8px;font-weight:700;color:var(--text)}
+.milik .kpm,.milik #status{font-size:11.5px;color:#8A9599}
+.milik #status:empty{display:none}
 
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:11px 16px;border-radius:var(--r-sm);font-size:14px;max-width:calc(100% - 40px);transition:all .2s;pointer-events:none;z-index:9}
 .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -159,17 +160,14 @@ footer #status:empty{display:none}
 
 <main class="wrap"><p class="note" id="preview" hidden>Pratonton: senarai sudah sebenar, tetapi pautan Google Drive belum diisi.</p><div id="list" aria-live="polite"></div></main>
 
-<div class="wrap"><section class="tg" aria-label="Komuniti Telegram">
- <svg class="lg" viewBox="0 0 240 240" aria-hidden="true"><defs><linearGradient id="tgg" x1=".5" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#2AABEE"/><stop offset="1" stop-color="#229ED9"/></linearGradient></defs><circle cx="120" cy="120" r="120" fill="url(#tgg)"/><path fill="#fff" d="M54.3 118.8c35-15.2 58.3-25.3 70-30.2 33.3-13.9 40.3-16.3 44.8-16.4 1 0 3.2.2 4.7 1.4 1.2 1 1.5 2.3 1.7 3.3.2 1 .4 3.1.2 4.7-1.8 19-9.6 65.1-13.6 86.3-1.7 9-5 12-8.2 12.3-7 .6-12.3-4.6-19-9-10.6-6.9-16.5-11.2-26.8-18-11.9-7.8-4.2-12.1 2.6-19.1 1.8-1.8 32.5-29.8 33.1-32.3.1-.3.1-1.5-.6-2.1-.7-.6-1.7-.4-2.5-.2-1.1.2-17.9 11.4-50.6 33.5-4.8 3.3-9.1 4.9-13 4.8-4.3-.1-12.5-2.4-18.7-4.4-7.5-2.4-13.5-3.7-13-7.9.3-2.2 3.3-4.4 8.9-6.7z"/></svg>
- <div class="tx"><h3>Sertai Komuniti Cg. Ikhwan</h3><p>Dapatkan tip, kemas kini app dan bahan percuma terus di Telegram.</p></div>
- <a class="go" href="https://t.me/cgikhwann" target="_blank" rel="noopener">Sertai Telegram <span aria-hidden="true">→</span></a>
-</section></div>
-
-<footer>
+<footer class="milik">
   <div class="wrap">
-    <p class="cr">© 2026 BukuKu · Hak cipta terpelihara</p>
-    <p class="by">Dibangunkan oleh Cikgu Ikhwan</p>
-    <p class="mj">Percuma untuk guru dan murid · Dilarang dijual</p>
+    <div class="mk">
+      <a class="tgk" href="https://t.me/cgikhwann" target="_blank" rel="noopener" aria-label="Komuniti Telegram Cg. Ikhwan" title="Sertai Komuniti Cg. Ikhwan di Telegram"><svg viewBox="0 0 240 240" aria-hidden="true"><defs><linearGradient id="tgg" x1=".5" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#2AABEE"/><stop offset="1" stop-color="#229ED9"/></linearGradient></defs><circle cx="120" cy="120" r="120" fill="url(#tgg)"/><path fill="#fff" d="M54.3 118.8c35-15.2 58.3-25.3 70-30.2 33.3-13.9 40.3-16.3 44.8-16.4 1 0 3.2.2 4.7 1.4 1.2 1 1.5 2.3 1.7 3.3.2 1 .4 3.1.2 4.7-1.8 19-9.6 65.1-13.6 86.3-1.7 9-5 12-8.2 12.3-7 .6-12.3-4.6-19-9-10.6-6.9-16.5-11.2-26.8-18-11.9-7.8-4.2-12.1 2.6-19.1 1.8-1.8 32.5-29.8 33.1-32.3.1-.3.1-1.5-.6-2.1-.7-.6-1.7-.4-2.5-.2-1.1.2-17.9 11.4-50.6 33.5-4.8 3.3-9.1 4.9-13 4.8-4.3-.1-12.5-2.4-18.7-4.4-7.5-2.4-13.5-3.7-13-7.9.3-2.2 3.3-4.4 8.9-6.7z"/></svg></a>
+      <div><b class="mn">Buku<span>Ku</span></b><span class="mp">Cikgu Ikhwan</span><a class="tgt" href="https://t.me/cgikhwann" target="_blank" rel="noopener">Sertai komuniti di Telegram →</a></div>
+    </div>
+    <p class="mc">© 2026 BukuKu · <span>Hak cipta terpelihara</span></p>
+    <p class="mc mj">Percuma untuk guru dan murid · Dilarang dijual</p>
     <p class="kpm">Buku teks dan DSKP ialah hak cipta Kementerian Pendidikan Malaysia.</p>
     <p id="status"></p>
   </div>
