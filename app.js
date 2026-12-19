@@ -11,8 +11,11 @@ let DATA = [];
 // Pautan kongsi Drive -> pautan muat turun terus
 function driveDownload(url){
   const m = url.match(/\/d\/([\w-]{10,})/) || url.match(/[?&]id=([\w-]{10,})/);
-  return m ? `https://drive.google.com/uc?export=download&id=${m[1]}` : url;
+  if (!m) return url;
+  // iPhone/iPad: buka paparan PDF Google Drive (boleh baca terus, ada butang muat turun / simpan ke Files)
+  return IOS ? `https://drive.google.com/file/d/${m[1]}/view` : `https://drive.google.com/uc?export=download&id=${m[1]}`;
 }
+const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 function el(tag, attrs = {}, kids = []){
@@ -26,6 +29,7 @@ function el(tag, attrs = {}, kids = []){
 
 function link(f, cls, text){
   const a = el('a', {class: cls, href: f.url ? driveDownload(f.url) : '#', rel: 'noopener', title: f.fail});
+  if (f.url && IOS) a.target = '_blank';
   a.innerHTML = DL; a.append(text);
   if (!f.url) a.addEventListener('click', e => { e.preventDefault(); toast('Pratonton: pautan Google Drive untuk fail ini belum diisi.'); });
   return a;
