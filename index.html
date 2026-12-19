@@ -90,10 +90,14 @@ ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 
 .empty{padding:40px 0;color:var(--muted);text-align:center}
 .note{margin:28px 0 0;padding:12px 14px;border-left:3px solid var(--amber);background:#FFF8EC;color:#6B4A12;font-size:14px;border-radius:0 var(--r-sm) var(--r-sm) 0}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:13.5px}
-footer p{margin:0 0 6px}
-footer .cr{color:var(--ink);font-weight:600;margin-bottom:10px}
-footer .mj{font-weight:700;color:var(--text);margin-top:-2px}
+footer{border-top:1px solid var(--line);padding:28px 0 calc(48px + env(safe-area-inset-bottom));color:var(--muted);font-size:13px;line-height:1.5;text-align:center}
+footer p{margin:0;text-wrap:balance}
+footer .cr{color:var(--ink);font-weight:600;font-size:14px}
+footer .by{margin-top:2px}
+footer .mj{margin-top:12px;font-weight:700;color:var(--text)}
+footer .kpm{margin-top:12px;font-size:12px}
+footer #status{margin-top:16px;font-size:12px}
+footer #status:empty{display:none}
 .tg{margin:32px 0 36px;display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:20px;border:2px solid #2AABEE;border-bottom-width:5px;background:color-mix(in srgb,#2AABEE 9%,var(--white))}
 .tg .lg{width:56px;height:56px;flex:none}
 .tg .tx{flex:1;min-width:0}
@@ -163,10 +167,11 @@ footer .mj{font-weight:700;color:var(--text);margin-top:-2px}
 
 <footer>
   <div class="wrap">
-    <p id="status"></p>
-    <p class="cr">© 2026 BukuKu · Hak cipta terpelihara · Dibangunkan oleh Cikgu Ikhwan</p>
+    <p class="cr">© 2026 BukuKu · Hak cipta terpelihara</p>
+    <p class="by">Dibangunkan oleh Cikgu Ikhwan</p>
     <p class="mj">Percuma untuk guru dan murid · Dilarang dijual</p>
-    <p>Buku teks dan DSKP ialah hak cipta Kementerian Pendidikan Malaysia.</p>
+    <p class="kpm">Buku teks dan DSKP ialah hak cipta Kementerian Pendidikan Malaysia.</p>
+    <p id="status"></p>
   </div>
 </footer>
 
