@@ -125,10 +125,29 @@ ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .acts{flex-wrap:wrap;justify-content:flex-end}
 .btn.ds{width:auto!important;min-width:52px;justify-content:center}
 .row.many{flex-wrap:wrap}.row.many .nm{flex-basis:100%}.row.many .acts{justify-content:flex-start}
+#splash{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:var(--paper);transition:opacity .45s ease,visibility .45s}
+#splash.out{opacity:0;visibility:hidden}
+#splash img{width:96px;height:96px;filter:drop-shadow(0 10px 18px rgba(15,118,110,.28));animation:sp-pop .7s cubic-bezier(.34,1.56,.64,1) both}
+#splash .nm{font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.01em;animation:sp-up .5s .35s ease both}
+#splash .nm span{color:var(--teal)}
+#splash .tg2{font-size:14px;color:var(--muted);animation:sp-up .5s .5s ease both}
+#splash .bar{width:120px;height:4px;border-radius:4px;background:var(--teal-wash);overflow:hidden;margin-top:8px;animation:sp-up .4s .6s ease both}
+#splash .bar i{display:block;height:100%;width:100%;background:var(--teal);border-radius:4px;transform-origin:left;animation:sp-fill 1.4s .6s ease-in-out both}
+@keyframes sp-pop{0%{opacity:0;transform:scale(.4) rotate(-12deg)}100%{opacity:1;transform:none}}
+@keyframes sp-up{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
+@keyframes sp-fill{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){#splash *{animation:none!important}}
 </style>
 <script defer src="https://ekwanbiz.github.io/analyticx/t.js" data-app="bukuku"></script>
 </head>
 <body>
+<div id="splash" aria-hidden="true">
+  <img src="icons/ikon.svg" alt="">
+  <div class="nm">Buku<span>Ku</span></div>
+  <div class="tg2">Buku teks dan DSKP, terus muat turun</div>
+  <div class="bar"><i></i></div>
+</div>
+<script>setTimeout(function(){var e=document.getElementById('splash');e.classList.add('out');setTimeout(function(){e.remove()},500)},2000)</script>
 <header class="top">
   <div class="wrap">
     <div class="brand">
