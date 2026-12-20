@@ -39,7 +39,13 @@
     },
     {
      "nama": "Bahasa Cina",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Bahasa Cina - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1zUuaKH6iqpZNH20PL1A998vBaOGsBeEV/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SJK KP2027",
@@ -57,7 +63,7 @@
      "nama": "Bahasa Inggeris",
      "buku_teks": [
       {
-       "label": "SK KP2027",
+       "label": "SJKC KP2027",
        "fail": "Tahun 1 - Bahasa Inggeris - SK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1aChcepr_A9of3tlAvP2rq1FJaOxHwOo9/view?usp=sharing"
       }
@@ -79,9 +85,9 @@
      "nama": "Bahasa Melayu",
      "buku_teks": [
       {
-       "label": "SJK KP2027",
-       "fail": "Tahun 1 - Bahasa Melayu - SJK KP2027.pdf",
-       "url": "https://drive.google.com/file/d/1jf7X19QSRhl1G6AS4n7SzDPvj5EpuLVZ/view?usp=sharing"
+       "label": "SJKC KP2027",
+       "fail": "Tahun 1 - Bahasa Melayu - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1cJ9QPoqisPX6jgudIHQhwPnGRmCQCnvA/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -117,6 +123,11 @@
      "nama": "Matematik",
      "buku_teks": [
       {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Matematik - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1uI0PSeG74EnJrlhIJ-zdU64tyjKQ-C8s/view?usp=sharing"
+      },
+      {
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Matematik - SJKC KP2027.pdf",
        "url": "https://drive.google.com/file/d/1G8DHQVuc5Hza9RnNNT3wZnvSSVovJIFo/view?usp=sharing"
@@ -132,7 +143,13 @@
     },
     {
      "nama": "Pendidikan Islam",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Pendidikan Islam - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1tz560IlQM_76ylv-nRpiT5soQW58x3cQ/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SK KP2027",
@@ -144,6 +161,11 @@
     {
      "nama": "Pendidikan Jasmani",
      "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Pendidikan Jasmani - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1c53Q_JYHE0RBGYwnhDJhTow-hWFKZxBO/view?usp=sharing"
+      },
       {
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Pendidikan Jasmani - SJKC KP2027.pdf",
@@ -160,7 +182,13 @@
     },
     {
      "nama": "Pendidikan Moral",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Pendidikan Moral - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1YBCw1UMeQTTzHWMO4YIaIfEMNRZc45Z_/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SK KP2027",
