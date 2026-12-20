@@ -108,18 +108,13 @@ ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .milik{margin-top:40px;padding:24px 0 calc(32px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.45}
 .milik .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
 .milik .mk{display:flex;align-items:center;gap:12px;text-align:left}
-.milik .mk div{display:flex;flex-direction:column}
+.milik .mk div{display:flex;flex-direction:column;align-items:center;text-align:center}
 .milik .mn{font-size:16px;font-weight:800;color:var(--ink)}
 .milik .mn span{color:var(--teal)}
 .milik .mp{color:var(--text);font-weight:600}
-.milik .tgk{display:block;width:48px;height:48px;flex:none;border-radius:50%;transition:transform .15s}
-.milik .tgk:hover{transform:scale(1.06)}
-.milik .tgk svg{width:100%;height:100%;display:block}
-.milik .tgt{color:#2AABEE;font-weight:700;font-size:13px;text-decoration:none}
-.milik .tgt:hover{text-decoration:underline}
 .milik p{margin:0;text-wrap:balance}
 .milik .mc{font-size:12px;color:var(--muted)}
-.milik .mj{margin-top:-8px;font-weight:700;color:var(--text)}
+.milik .mj{font-weight:700;color:var(--text)}
 .milik .kpm,.milik #status{font-size:11.5px;color:#8A9599}
 .milik #status:empty{display:none}
 
@@ -216,11 +211,9 @@ ul.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 <footer class="milik">
   <div class="wrap">
     <div class="mk">
-      <a class="tgk" href="https://t.me/cgikhwann" target="_blank" rel="noopener" aria-label="Komuniti Telegram Cg. Ikhwan" title="Sertai Komuniti Cg. Ikhwan di Telegram"><svg viewBox="0 0 240 240" aria-hidden="true"><defs><linearGradient id="tgg" x1=".5" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#2AABEE"/><stop offset="1" stop-color="#229ED9"/></linearGradient></defs><circle cx="120" cy="120" r="120" fill="url(#tgg)"/><path fill="#fff" d="M54.3 118.8c35-15.2 58.3-25.3 70-30.2 33.3-13.9 40.3-16.3 44.8-16.4 1 0 3.2.2 4.7 1.4 1.2 1 1.5 2.3 1.7 3.3.2 1 .4 3.1.2 4.7-1.8 19-9.6 65.1-13.6 86.3-1.7 9-5 12-8.2 12.3-7 .6-12.3-4.6-19-9-10.6-6.9-16.5-11.2-26.8-18-11.9-7.8-4.2-12.1 2.6-19.1 1.8-1.8 32.5-29.8 33.1-32.3.1-.3.1-1.5-.6-2.1-.7-.6-1.7-.4-2.5-.2-1.1.2-17.9 11.4-50.6 33.5-4.8 3.3-9.1 4.9-13 4.8-4.3-.1-12.5-2.4-18.7-4.4-7.5-2.4-13.5-3.7-13-7.9.3-2.2 3.3-4.4 8.9-6.7z"/></svg></a>
-      <div><b class="mn">Buku<span>Ku</span></b><span class="mp">Cikgu Ikhwan</span><a class="tgt" href="https://t.me/cgikhwann" target="_blank" rel="noopener">Sertai komuniti di Telegram →</a></div>
+      <div><b class="mn">Buku<span>Ku</span></b></div>
     </div>
-    <p class="mc">© 2026 BukuKu · <span>Hak cipta terpelihara</span></p>
-    <p class="mc mj">Percuma untuk guru dan murid · Dilarang dijual</p>
+    <p class="mc mj">Percuma untuk guru dan murid</p>
     <p class="kpm">Buku teks dan DSKP ialah hak cipta Kementerian Pendidikan Malaysia.</p>
     <p id="status"></p>
   </div>
