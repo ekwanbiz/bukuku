@@ -1,5 +1,5 @@
 {
- "dikemas_kini": "2026-12-19",
+ "dikemas_kini": "2026-12-20",
  "tahap": [
   {
    "nama": "Tahun 1",
@@ -7,6 +7,11 @@
     {
      "nama": "Alam dan Manusia",
      "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Alam & Manusia -SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/15I1bYN9U9WBro6wPCvHdyYME_OZRwmwu/view?usp=sharing"
+      },
       {
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Alam dan Manusia - SJKC KP2027.pdf",
