@@ -1,5 +1,5 @@
 {
- "dikemas_kini": "2026-12-20",
+ "dikemas_kini": "2027-01-01",
  "tahap": [
   {
    "nama": "Tahun 1",
@@ -16,6 +16,26 @@
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Alam dan Manusia - SJKC KP2027.pdf",
        "url": "https://drive.google.com/file/d/1IK79biqnN3AOYnRA3vOWoGI0PMmwy6iO/view?usp=sharing"
+      },
+      {
+       "label": "SJKT KP2027",
+       "fail": "Tahun 1 - Alam dan Manusia - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1QVfrnpOej6vFRA0XOrblB6WpnlzEAdM7/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Alam dan Manusia - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1heBj7qVGiJIr9PO0fLPZArq6FNosJLhK/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKC KP2027",
+       "fail": "Tahun 1 - Alam dan Manusia (Buku Aktiviti) - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/10ZacnSRefnCpVa2xLxNU_Iu-KnUJVRqT/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKT KP2027",
+       "fail": "Tahun 1 - Alam dan Manusia (Buku Aktiviti) - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1ab7-gaBUqpd3XyNiYchZVH5RR7EJ_CrO/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -28,7 +48,13 @@
     },
     {
      "nama": "Bahasa Arab",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Bahasa Arab - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/10fLBQhTkHMCX8w7RsVNgbXZFT7rGSVl-/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SK KP2027",
@@ -44,6 +70,21 @@
        "label": "SK KP2027",
        "fail": "Tahun 1 - Bahasa Cina - SK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1zUuaKH6iqpZNH20PL1A998vBaOGsBeEV/view?usp=sharing"
+      },
+      {
+       "label": "SJKC KP2027",
+       "fail": "Tahun 1 - Bahasa Cina - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1I_JOFw6Rwe7zhYO-yHsxoiMfAs3_dIcc/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Bahasa Cina - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1BYb-xCNyfmidbp84GkX9zNpc-FUUYxpv/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKC KP2027",
+       "fail": "Tahun 1 - Bahasa Cina (Buku Aktiviti) - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1oqCV2KCo-bA9YN4JTo7vwCh2NJzGjxf2/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -63,9 +104,19 @@
      "nama": "Bahasa Inggeris",
      "buku_teks": [
       {
-       "label": "SJKC KP2027",
+       "label": "SK KP2027",
        "fail": "Tahun 1 - Bahasa Inggeris - SK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1aChcepr_A9of3tlAvP2rq1FJaOxHwOo9/view?usp=sharing"
+      },
+      {
+       "label": "SJKC KP2027",
+       "fail": "Tahun 1 - Bahasa Inggeris - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1wdTAw9fcA9VWRmG7b9QwJlQdUFwYFhrd/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Bahasa Inggeris - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1_C8coV5YvyTSuYF0_BkiwRAZjQFKYeHp/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -85,9 +136,34 @@
      "nama": "Bahasa Melayu",
      "buku_teks": [
       {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Bahasa Melayu - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1ENEjDg3heFIgwEy2N39DSiE0xHeta7Pv/view?usp=sharing"
+      },
+      {
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Bahasa Melayu - SJKC KP2027.pdf",
        "url": "https://drive.google.com/file/d/1cJ9QPoqisPX6jgudIHQhwPnGRmCQCnvA/view?usp=sharing"
+      },
+      {
+       "label": "SJKT KP2027",
+       "fail": "Tahun 1 - Bahasa Melayu - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1cJ9QPoqisPX6jgudIHQhwPnGRmCQCnvA/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Bahasa Melayu - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1PsskeVhbT9O7JpqG94fdLVXkwkl2X4jL/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKC KP2027",
+       "fail": "Tahun 1 - Bahasa Melayu (Buku Aktiviti) - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1nirPndAfnxt2ShHD6-2bNnmrcxmEKjAM/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKT KP2027",
+       "fail": "Tahun 1 - Bahasa Melayu (Buku Aktiviti) - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1nirPndAfnxt2ShHD6-2bNnmrcxmEKjAM/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -105,7 +181,33 @@
     },
     {
      "nama": "Bahasa Tamil",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SK KP2027",
+       "fail": "Tahun 1 - Bahasa Tamil - SK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1wkSpATfh6u3wf6yPaD4onTppuv8gQAsn/view?usp=sharing"
+      },
+      {
+       "label": "SJKT KP2027",
+       "fail": "Tahun 1 - Bahasa Tamil - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1bbmC6WP4E8KyxNs9w7koCuYEtN8pC_OL/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Bahasa Tamil - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1HJJ7-sfQ-eYR94S2XgKVFJLd-pB-ilM8/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKT KP2027",
+       "fail": "Tahun 1 - Bahasa Tamil (Buku Aktiviti) - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1YOQd-zLVbwy-mxSeov2SbSjGEHAB9fU2/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Bahasa Tamil (Buku Aktiviti) - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1FoTcjSbfRGD66mwaWropGpwCZKPvwgCx/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SJKT KP2027",
@@ -131,6 +233,21 @@
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Matematik - SJKC KP2027.pdf",
        "url": "https://drive.google.com/file/d/1G8DHQVuc5Hza9RnNNT3wZnvSSVovJIFo/view?usp=sharing"
+      },
+      {
+       "label": "SJKT KP2027",
+       "fail": "Tahun 1 - Matematik - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1KjolynZqT3u4LaJ0SA8tgMUMeyB39bcB/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Matematik - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1PdU4bbbv-b8j8q4fsWhKGJPlHAOrRw8a/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKC KP2027",
+       "fail": "Tahun 1 - Matematik (Buku Aktiviti) - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1udSrA5MPUr6Mx2IuueIVO0buVa3u4SpL/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -142,12 +259,28 @@
      ]
     },
     {
+     "nama": "Pendidikan Asas Individu Ketidakupayaan Penglihatan",
+     "buku_teks": [
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Pendidikan Asas Individu Ketidakupayaan Penglihatan - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1De0C9eHzXCcEzXcSLg763KIpCWEG6PqU/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
      "nama": "Pendidikan Islam",
      "buku_teks": [
       {
        "label": "SK KP2027",
        "fail": "Tahun 1 - Pendidikan Islam - SK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1tz560IlQM_76ylv-nRpiT5soQW58x3cQ/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Pendidikan Islam - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1EYafzeY9XzWs6_bv348H9xio8FFcK2xu/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -170,6 +303,26 @@
        "label": "SJKC KP2027",
        "fail": "Tahun 1 - Pendidikan Jasmani - SJKC KP2027.pdf",
        "url": "https://drive.google.com/file/d/1DzixlfIX4HKcAPrleWFa0__9c5-Hj6vk/view?usp=sharing"
+      },
+      {
+       "label": "SJKT KP2027",
+       "fail": "Tahun 1 - Pendidikan Jasmani - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1PzBgVKUZtzn1mWjvayUEXb3MUTGVWZa_/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Pendidikan Jasmani - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1YjZkwXYNVL14j4NjopHpp15NUPBDFeIL/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKC KP2027",
+       "fail": "Tahun 1 - Pendidikan Jasmani (Buku Aktiviti) - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1wFXfxLAnPATHbBx6Lv854E8_NWtvOEMd/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKT KP2027",
+       "fail": "Tahun 1 - Pendidikan Jasmani (Buku Aktiviti) - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/16jpSAKG_F7iy-pp0pWBXFAPX7b_htdCn/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -187,6 +340,26 @@
        "label": "SK KP2027",
        "fail": "Tahun 1 - Pendidikan Moral - SK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1YBCw1UMeQTTzHWMO4YIaIfEMNRZc45Z_/view?usp=sharing"
+      },
+      {
+       "label": "SJKC KP2027",
+       "fail": "Tahun 1 - Pendidikan Moral - SJKC KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1sXSY2h_EK-dEZco5ZVDVZxU5481IsWGX/view?usp=sharing"
+      },
+      {
+       "label": "SJKT KP2027",
+       "fail": "Tahun 1 - Pendidikan Moral - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1i-T-3Dp3JPQXCbGUiDxjPBpQHQBloUHK/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Pendidikan Moral - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/17aaeXlU7IEPQ-Xa7X6UTPYYSXTVj6-V8/view?usp=sharing"
+      },
+      {
+       "label": "Buku Aktiviti SJKT KP2027",
+       "fail": "Tahun 1 - Pendidikan Moral (Buku Aktiviti) - SJKT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/16J5Dk8HfcWrfJHIsTVcjj-F56LUXiTYB/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -196,6 +369,17 @@
        "url": "https://drive.google.com/file/d/1baMGxk2UNIiHNhwRG0n2pdRMvFeTsvZG/view?usp=sharing"
       }
      ]
+    },
+    {
+     "nama": "Pengurusan Kehidupan",
+     "buku_teks": [
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tahun 1 - Pengurusan Kehidupan - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1GtupNrzffqWa2_leevEsHTU3leBMxnIs/view?usp=sharing"
+      }
+     ],
+     "dskp": []
     }
    ]
   },
@@ -1521,8 +1705,58 @@
    "nama": "Tingkatan 1",
    "subjek": [
     {
+     "nama": "Al-Lughah al-Arabiah al-Muasirah",
+     "buku_teks": [
+      {
+       "label": "KBD KP2027",
+       "fail": "Tingkatan 1 - Al-Lughah al-Arabiah al-Muasirah - KBD KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1KxCVMkAmF1n5WcO5TjU3tEO50PL69gUk/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Al-Quran wa al-Tafsir",
+     "buku_teks": [
+      {
+       "label": "KBD KP2027",
+       "fail": "Tingkatan 1 - Al-Quran wa al-Tafsir - KBD KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1Icx9GshaCqum0kJcqpddctn_G5n9Q4D_/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Al-Syariah",
+     "buku_teks": [
+      {
+       "label": "KBD KP2027",
+       "fail": "Tingkatan 1 - Al-Syariah - KBD KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1_QCLeUFEy_957JxEj1KAVGbFoSkH8Hqf/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Asas Akuakultur",
+     "buku_teks": [
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Asas Akuakultur - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1w5hhn68H-AsmI8dCze_xfpatEFi3jn_Q/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
      "nama": "Bahasa Arab",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Bahasa Arab - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1V7s3Q6DmLOFOpVYppxN_ZGgpvbcigLnS/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1530,6 +1764,17 @@
        "url": "https://drive.google.com/file/d/1QdKHEm-aEHUMINHsLHWk4y1HfYYWA9Uz/view?usp=sharing"
       }
      ]
+    },
+    {
+     "nama": "Bahasa Arab Komunikasi",
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Bahasa Arab Komunikasi - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1UjhR8Ty2rZWV4K1dUs9gAtvYhTvVmSM2/view?usp=sharing"
+      }
+     ],
+     "dskp": []
     },
     {
      "nama": "Bahasa Cina",
@@ -1550,7 +1795,13 @@
     },
     {
      "nama": "Bahasa Cina Komunikasi",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Bahasa Cina Komunikasi - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/19wW-TvP-qShPjgBBlsaYt7vLUqs2IbRc/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1566,6 +1817,11 @@
        "label": "SMK KP2027",
        "fail": "Tingkatan 1 - Bahasa Inggeris - SMK KP2027.pdf",
        "url": "https://drive.google.com/file/d/11DYBYgGPXx4mr3Nior9EJjkmShaCFTcu/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Bahasa Inggeris - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1qAMAnvRNIDtnK4Ta--sgK8yQ3Sk5iNfz/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -1578,7 +1834,18 @@
     },
     {
      "nama": "Bahasa Melayu",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Bahasa Melayu - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/12pDXTrwDBsXRlYLFujUg0iWZzFDUlam7/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Bahasa Melayu - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1zSvsUekdPlVWfgnT4Q-8S94bO9cXedpi/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1589,7 +1856,13 @@
     },
     {
      "nama": "Bahasa Tamil",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Bahasa Tamil - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1ly8EToHa0ktV8nMph-sLJrokyxxi1wO1/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1616,12 +1889,33 @@
      ]
     },
     {
+     "nama": "Hifz al-Quran",
+     "buku_teks": [
+      {
+       "label": "KBT KP2027",
+       "fail": "Tingkatan 1 - Hifz al-Quran - KBT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1IgPhuWdvCWHpg1tIGrQMZZYBRaOpncPo/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
      "nama": "Matematik",
      "buku_teks": [
       {
        "label": "SMK KP2027",
        "fail": "Tingkatan 1 - Matematik - SMK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1vAdK9n4O5wRn2Pl0Szap6zSnQ70hiOOZ/view?usp=sharing"
+      },
+      {
+       "label": "DLP KP2027",
+       "fail": "Tingkatan 1 - Matematik - DLP KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1pY0uaBJ_oXHmwn6hKr28VSvT0pXqAlKR/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Matematik - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1QRH_1PeFISG4vRmX4RK6H2eNruvUIYPh/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -1634,7 +1928,18 @@
     },
     {
      "nama": "Pendidikan Islam",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Islam - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/15G41xgoK2t9YLSBaZz9pw1Xg3KiudDVV/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Islam - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/12xonly3kOakZFGHJQKpwY9EIrYL0tPmV/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1650,6 +1955,11 @@
        "label": "SMK KP2027",
        "fail": "Tingkatan 1 - Pendidikan Jasmani dan Kesihatan - SMK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1slSC0tX3rsH16TCoDRpmpSOciIwOPDgp/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Jasmani dan Kesihatan - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/18MtgKjYcEWdN28JoFy0st5_hexSv9LFf/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -1662,7 +1972,18 @@
     },
     {
      "nama": "Pendidikan Moral",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Moral - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1e9XJHz8JppTXkyhSKOgPhU0XwNdRzEZ5/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Moral - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1BOb_C4i5CT0K_2-vb2EJsQY9iWD4qgdc/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1673,7 +1994,18 @@
     },
     {
      "nama": "Pendidikan Muzik",
-     "buku_teks": [],
+     "buku_teks": [
+      {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Muzik - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1vRbvsR6iWbDtvSbetVYSMFYe1zNOtvK7/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Muzik - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1SJ5jiaMr0Z2ifOV7WgzrI3GpNKMAJ-kA/view?usp=sharing"
+      }
+     ],
      "dskp": [
       {
        "label": "SMK KP2027",
@@ -1686,14 +2018,19 @@
      "nama": "Pendidikan Seni Visual",
      "buku_teks": [
       {
+       "label": "SMK KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Seni Visual - SMK KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1xZ8Bx51cRn1pM9lclzHdTXhcYzU6MO9S/view?usp=sharing"
+      },
+      {
        "label": "SMK",
        "fail": "Tingkatan 1 - Pendidikan Seni Visual - SMK.pdf",
        "url": "https://drive.google.com/file/d/1ZG7D0tuGQ7z34EOjaqJsBjDN3cpaDKUm/view?usp=sharing"
       },
       {
-       "label": "SMK KP2027",
-       "fail": "Tingkatan 1 - Pendidikan Seni Visual - SMK KP2027.pdf",
-       "url": "https://drive.google.com/file/d/1xZ8Bx51cRn1pM9lclzHdTXhcYzU6MO9S/view?usp=sharing"
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Pendidikan Seni Visual - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1IST5i4Y5thqPW6t13rR9SOZ6qUFLYaLx/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -1710,17 +2047,28 @@
      ]
     },
     {
-     "nama": "Sains",
+     "nama": "Pengurusan Kehidupan",
      "buku_teks": [
       {
-       "label": "DLP KP2027",
-       "fail": "Tingkatan 1 - Sains - DLP KP2027.pdf",
-       "url": "https://drive.google.com/file/d/12dOWEIfS7KVJGoieEzmX1UNeduH95oQq/view?usp=sharing"
-      },
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Pengurusan Kehidupan - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/13c0MwvqvuRNg0uEF9sS2-8Z2Q_ylcsYG/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Sains",
+     "buku_teks": [
       {
        "label": "SMK KP2027",
        "fail": "Tingkatan 1 - Sains - SMK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1Hsmy47l_N_nZv2TXC7kXLcjz-Hcfe47c/view?usp=sharing"
+      },
+      {
+       "label": "DLP KP2027",
+       "fail": "Tingkatan 1 - Sains - DLP KP2027.pdf",
+       "url": "https://drive.google.com/file/d/12dOWEIfS7KVJGoieEzmX1UNeduH95oQq/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -1738,6 +2086,11 @@
        "label": "SMK KP2027",
        "fail": "Tingkatan 1 - Sejarah - SMK KP2027.pdf",
        "url": "https://drive.google.com/file/d/1f9G78-EsDggYu0SpVatwXajfogv3Gmph/view?usp=sharing"
+      },
+      {
+       "label": "Pendidikan Khas KP2027",
+       "fail": "Tingkatan 1 - Sejarah - PKhas KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1cEjTK2wjPlD7TYwOv_79jtMe2UR5atSI/view?usp=sharing"
       }
      ],
      "dskp": [
@@ -1747,6 +2100,50 @@
        "url": "https://drive.google.com/file/d/1wo7Y1yMab0mjR67jnMl70gfbFsUiIvRI/view?usp=sharing"
       }
      ]
+    },
+    {
+     "nama": "Seni Muzik",
+     "buku_teks": [
+      {
+       "label": "SSeM KP2027",
+       "fail": "Tingkatan 1 - Seni Muzik - SSeM KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1B34_Xs3IjEkdZdWhPAhLJVkTg_SJaplE/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Seni Tari",
+     "buku_teks": [
+      {
+       "label": "SSeM KP2027",
+       "fail": "Tingkatan 1 - Seni Tari - SSeM KP2027.pdf",
+       "url": "https://drive.google.com/file/d/18j227uFxSgSQgIGWnVAcZNWWSiXGzc3M/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Seni Teater",
+     "buku_teks": [
+      {
+       "label": "SSeM KP2027",
+       "fail": "Tingkatan 1 - Seni Teater - SSeM KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1aLdKaA7BJVaCj57pNVSgvqpgdexkePXn/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Seni Visual",
+     "buku_teks": [
+      {
+       "label": "SSeM KP2027",
+       "fail": "Tingkatan 1 - Seni Visual - SSeM KP2027.pdf",
+       "url": "https://drive.google.com/file/d/11z5cbY3ABNDh2ocsDkxexTeStnoceABn/view?usp=sharing"
+      }
+     ],
+     "dskp": []
     },
     {
      "nama": "Teknologi dan Digital",
@@ -1764,6 +2161,28 @@
        "url": "https://drive.google.com/file/d/12ZMbdO_yrcydjJJKIdo5K_bJ2IEkMWNV/view?usp=sharing"
       }
      ]
+    },
+    {
+     "nama": "Ulum al-Quran",
+     "buku_teks": [
+      {
+       "label": "KBT KP2027",
+       "fail": "Tingkatan 1 - Ulum al-Quran - KBT KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1yAQ9S62o-hchJb0aoB-Wfm-GtA_bTLpx/view?usp=sharing"
+      }
+     ],
+     "dskp": []
+    },
+    {
+     "nama": "Usul al-Din",
+     "buku_teks": [
+      {
+       "label": "KBD KP2027",
+       "fail": "Tingkatan 1 - Usul al-Din - KBD KP2027.pdf",
+       "url": "https://drive.google.com/file/d/1Sj7hLXQ-ZtKNiv3PBnDMvrF557cuA3ZA/view?usp=sharing"
+      }
+     ],
+     "dskp": []
     }
    ]
   },
